@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35312.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DishesDirectoryAppCloudDb", "DishesDirectoryAppCloudDb\DishesDirectoryAppCloudDb.csproj", "{71D98DFA-302C-4F8E-AE21-829AD95D580F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{71D98DFA-302C-4F8E-AE21-829AD95D580F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{71D98DFA-302C-4F8E-AE21-829AD95D580F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{71D98DFA-302C-4F8E-AE21-829AD95D580F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{71D98DFA-302C-4F8E-AE21-829AD95D580F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CC6C598E-A5B6-41B8-9D39-98879B4F230B}
+	EndGlobalSection
+EndGlobal
